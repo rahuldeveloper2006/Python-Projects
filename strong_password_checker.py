@@ -25,7 +25,7 @@ def password_check(password):
     if(re.search(r"[0-9]",password)):
         score+=1
     else:
-        print("add atleast one number")
+        print("add at least one number")
     if(re.search(r"[!@#$%^&*(),.?\":{}|<>]",password)):
         score+=1
     else:
@@ -37,8 +37,8 @@ def password_check(password):
         print("very strong password")
         speaker.speak(" excellent your password is very strong")
     elif(score>3):
-        speaker.speak("mediam password")
-        print("mediam strength password")
+        speaker.speak("medium strength password")
+        print("medium strength password")
     else:
         speaker.speak("weak password")
         print("weak password")
